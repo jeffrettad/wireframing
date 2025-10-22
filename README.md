@@ -1,4 +1,4 @@
-# Importance of# wireframing
+# Importance of wireframing
 # Key Elements in a Wireframe
 - Layout Structure: Defines the arrangement of elements on the page.
 - Navigation: Shows how users will move through the site or application.
